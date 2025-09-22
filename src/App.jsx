@@ -132,7 +132,7 @@ const App = () => {
           return (
             <div
               key={index}
-              className="w-8 h-8 transition-colors duration-[200ms] ease-in-out"
+              className="lg:w-8 lg:h-8 w-4 h-4 transition-colors duration-[200ms] ease-in-out"
               style={{
                 backgroundColor: getCellColor(row, col)
               }}
